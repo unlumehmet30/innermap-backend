@@ -1,0 +1,10 @@
+echo "# Sanal Ortamlar
+venv/
+innerenv/
+
+# Hassas Bilgiler
+.env
+
+# Python Derleme Dosyaları
+__pycache__/
+*.pyc" > .gitignore
